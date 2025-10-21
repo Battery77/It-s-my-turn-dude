@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b2ixww42ja3tc"]
+
+[ext_resource type="PackedScene" uid="uid://4rdmibw41hk8" path="res://field/battle_field/battle_field.tscn" id="1_hk5yd"]
+[ext_resource type="PackedScene" uid="uid://d1d8wlt871jdr" path="res://ui/battle_ui/battle_ui.tscn" id="2_bi5e7"]
+
+[node name="BattleScene" type="Node"]
+
+[node name="BattleField" parent="." instance=ExtResource("1_hk5yd")]
+
+[node name="BattleUI" parent="." instance=ExtResource("2_bi5e7")]

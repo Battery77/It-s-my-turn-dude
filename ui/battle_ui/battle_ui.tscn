@@ -1,0 +1,70 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1d8wlt871jdr"]
+
+[ext_resource type="Texture2D" uid="uid://rfs6pn05do3x" path="res://ui/battle_ui/battle_ui.png" id="2_3tkgy"]
+[ext_resource type="PackedScene" uid="uid://t767nkyp732h" path="res://ui/component/skill_button/battle_skill_button.tscn" id="3_7n777"]
+
+[node name="BattleUI" type="Control"]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="UIBackground" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -960.0
+offset_right = 960.0
+offset_bottom = 1080.0
+grow_horizontal = 2
+texture = ExtResource("2_3tkgy")
+
+[node name="SkillButtonContainer" type="GridContainer" parent="."]
+layout_mode = 0
+offset_left = 360.0
+offset_top = 750.0
+offset_right = 1560.0
+offset_bottom = 1070.0
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="SkillButton1" parent="SkillButtonContainer" instance=ExtResource("3_7n777")]
+layout_mode = 2
+
+[node name="SkillButton2" parent="SkillButtonContainer" instance=ExtResource("3_7n777")]
+layout_mode = 2
+
+[node name="SkillButton3" parent="SkillButtonContainer" instance=ExtResource("3_7n777")]
+layout_mode = 2
+
+[node name="SkillButton4" parent="SkillButtonContainer" instance=ExtResource("3_7n777")]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 670.0
+offset_top = 40.0
+offset_right = 690.0
+offset_bottom = 60.0
+color = Color(0.41598, 0.41598, 0.41598, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 657.0
+offset_top = 11.0
+offset_right = 667.0
+offset_bottom = 21.0
+color = Color(0.601223, 0.601223, 0.601223, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 665.0
+offset_top = 85.0
+offset_right = 695.0
+offset_bottom = 115.0
+color = Color(0.41598, 0.41598, 0.41598, 1)
