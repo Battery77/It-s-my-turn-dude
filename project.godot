@@ -14,11 +14,17 @@ config/name="It's my trun, dude"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GlobalSignal="*res://global/global_signal.gd"
+GlobalData="*res://global/global_data.gd"
+
 [display]
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/size/mode=3
+window/stretch/mode="canvas_items"
 
 [rendering]
 

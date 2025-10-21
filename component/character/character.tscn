@@ -1,10 +1,22 @@
-[gd_scene load_steps=3 format=3 uid="uid://bhq0l4pde0bok"]
+[gd_scene load_steps=4 format=3 uid="uid://bhq0l4pde0bok"]
 
 [ext_resource type="Script" uid="uid://djmp3eamwkpcx" path="res://component/character/character.gd" id="1_23ael"]
 [ext_resource type="Texture2D" uid="uid://bj0wys00us038" path="res://component/character/character.png" id="1_glpr6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_23ael"]
+size = Vector2(200, 200)
 
 [node name="Character" type="Node2D"]
 script = ExtResource("1_23ael")
 
 [node name="Sprite" type="Sprite2D" parent="."]
 texture = ExtResource("1_glpr6")
+
+[node name="CharMouseArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharMouseArea"]
+shape = SubResource("RectangleShape2D_23ael")
+
+[connection signal="input_event" from="CharMouseArea" to="." method="_on_char_mouse_area_input_event"]
+[connection signal="mouse_entered" from="CharMouseArea" to="." method="_on_char_mouse_area_mouse_entered"]
+[connection signal="mouse_exited" from="CharMouseArea" to="." method="_on_char_mouse_area_mouse_exited"]

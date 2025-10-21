@@ -1,11 +1,13 @@
-[gd_resource type="Resource" script_class="Skill" load_steps=2 format=3 uid="uid://bqcqrtp5nc5qa"]
+[gd_resource type="Resource" script_class="Skill" load_steps=3 format=3 uid="uid://bqcqrtp5nc5qa"]
 
 [ext_resource type="Script" uid="uid://buaa2bftgr3d3" path="res://component/skill/skill.gd" id="1_dhnl7"]
+[ext_resource type="Texture2D" uid="uid://dcfxne2tlgjtm" path="res://component/skill/skill_icon.png" id="1_hdnvk"]
 
 [resource]
 script = ExtResource("1_dhnl7")
-_name = "모아치기"
+icon = ExtResource("1_hdnvk")
+skillName = "모아치기"
 damage_ratio = 2.0
-action_time = 3.0
-recovery_time = 1.0
+cast_time = 4.0
+cooldown_time = 0.5
 metadata/_custom_type_script = "uid://buaa2bftgr3d3"

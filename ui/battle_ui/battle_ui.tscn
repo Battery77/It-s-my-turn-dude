@@ -1,9 +1,12 @@
-[gd_scene load_steps=3 format=3 uid="uid://d1d8wlt871jdr"]
+[gd_scene load_steps=5 format=3 uid="uid://d1d8wlt871jdr"]
 
+[ext_resource type="Script" uid="uid://bavwemb8l55po" path="res://ui/battle_ui/battle_ui.gd" id="1_gm1yj"]
 [ext_resource type="Texture2D" uid="uid://rfs6pn05do3x" path="res://ui/battle_ui/battle_ui.png" id="2_3tkgy"]
-[ext_resource type="PackedScene" uid="uid://t767nkyp732h" path="res://ui/component/skill_button/battle_skill_button.tscn" id="3_7n777"]
+[ext_resource type="PackedScene" uid="uid://t767nkyp732h" path="res://ui/battle_ui/skill_button/battle_skill_button.tscn" id="3_7n777"]
+[ext_resource type="PackedScene" uid="uid://dwskoaym4bnni" path="res://ui/battle_ui/window/char_info/char_info_window.tscn" id="4_gm1yj"]
 
 [node name="BattleUI" type="Control"]
+editor_description = "배틀 화면 전체 UI"
 custom_minimum_size = Vector2(1920, 1080)
 layout_mode = 3
 anchors_preset = 15
@@ -11,19 +14,19 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_gm1yj")
 
 [node name="UIBackground" type="TextureRect" parent="."]
+editor_description = "배경 UI"
+custom_minimum_size = Vector2(1920, 1080)
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -960.0
-offset_right = 960.0
+offset_right = 1920.0
 offset_bottom = 1080.0
-grow_horizontal = 2
 texture = ExtResource("2_3tkgy")
 
 [node name="SkillButtonContainer" type="GridContainer" parent="."]
+editor_description = "스킬 버튼 컨테이너"
 layout_mode = 0
 offset_left = 360.0
 offset_top = 750.0
@@ -68,3 +71,8 @@ offset_top = 85.0
 offset_right = 695.0
 offset_bottom = 115.0
 color = Color(0.41598, 0.41598, 0.41598, 1)
+
+[node name="CharInfoWindow" parent="." instance=ExtResource("4_gm1yj")]
+
+[connection signal="mouse_entered" from="CharInfoWindow" to="." method="_on_char_info_window_mouse_entered"]
+[connection signal="mouse_exited" from="CharInfoWindow" to="." method="_on_char_info_window_mouse_exited"]

@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="Character" load_steps=7 format=3 uid="uid://dsjrgjy0vhg3f"]
+[gd_resource type="Resource" script_class="Character" load_steps=8 format=3 uid="uid://dsjrgjy0vhg3f"]
 
+[ext_resource type="Texture2D" uid="uid://dmllpht8vqtwc" path="res://component/character/char_icon.png" id="1_638h3"]
 [ext_resource type="Script" uid="uid://egwnkvqchydk" path="res://component/character/data/character_data.gd" id="1_stvto"]
 [ext_resource type="Script" uid="uid://buaa2bftgr3d3" path="res://component/skill/skill.gd" id="2_et8gg"]
 [ext_resource type="Resource" uid="uid://5mmrobt841nm" path="res://component/skill/skill1.tres" id="3_x6rx4"]
@@ -9,8 +10,10 @@
 
 [resource]
 script = ExtResource("1_stvto")
-_name = "캐릭터3"
+icon = ExtResource("1_638h3")
+char_name = "캐릭터3"
 max_health = 300
+health = 300
 damage = 2
 speed = 1
 skills = Array[ExtResource("2_et8gg")]([ExtResource("3_x6rx4"), ExtResource("4_638h3"), ExtResource("5_tuxf6"), ExtResource("6_lith6")])

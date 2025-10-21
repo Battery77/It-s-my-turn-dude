@@ -1,17 +1,16 @@
 [gd_scene load_steps=7 format=3 uid="uid://4rdmibw41hk8"]
 
-[ext_resource type="Texture2D" uid="uid://c768dsix41kfw" path="res://field/battle_field/battle_background.png" id="1_720h2"]
+[ext_resource type="Script" uid="uid://c5w16cnko8ir8" path="res://field/battle_field/battle_field.gd" id="1_ktu65"]
 [ext_resource type="PackedScene" uid="uid://bhq0l4pde0bok" path="res://component/character/character.tscn" id="3_720h2"]
 [ext_resource type="Resource" uid="uid://clectt13vmpa" path="res://component/character/data/char1.tres" id="3_rui0p"]
 [ext_resource type="Resource" uid="uid://benxdtvhu67im" path="res://component/character/data/char2.tres" id="4_b0ve8"]
 [ext_resource type="Resource" uid="uid://dsjrgjy0vhg3f" path="res://component/character/data/char3.tres" id="5_ktu65"]
 [ext_resource type="Resource" uid="uid://cjax66wbsnoij" path="res://component/character/data/char4.tres" id="6_r63e7"]
 
-[node name="BattleField" type="Node2D"]
-
-[node name="Background" type="Sprite2D" parent="."]
-texture = ExtResource("1_720h2")
-offset = Vector2(960, 540)
+[node name="BattleField" type="Node2D" node_paths=PackedStringArray("player_units", "enemy_units")]
+script = ExtResource("1_ktu65")
+player_units = [NodePath("Units/PlayerUnit/PlayerChar1"), NodePath("Units/PlayerUnit/PlayerChar2")]
+enemy_units = [NodePath("Units/EnemyUnit/EnemyChar1"), NodePath("Units/EnemyUnit/EnemyChar2")]
 
 [node name="Units" type="Node2D" parent="."]
 position = Vector2(960, 540)
@@ -20,18 +19,18 @@ position = Vector2(960, 540)
 position = Vector2(-500, -230)
 
 [node name="PlayerChar1" parent="Units/PlayerUnit" instance=ExtResource("3_720h2")]
-charData = ExtResource("3_rui0p")
+char_data = ExtResource("3_rui0p")
 
 [node name="PlayerChar2" parent="Units/PlayerUnit" instance=ExtResource("3_720h2")]
 position = Vector2(0, 250)
-charData = ExtResource("4_b0ve8")
+char_data = ExtResource("4_b0ve8")
 
 [node name="EnemyUnit" type="Node2D" parent="Units"]
 position = Vector2(500, -230)
 
 [node name="EnemyChar1" parent="Units/EnemyUnit" instance=ExtResource("3_720h2")]
-charData = ExtResource("5_ktu65")
+char_data = ExtResource("5_ktu65")
 
 [node name="EnemyChar2" parent="Units/EnemyUnit" instance=ExtResource("3_720h2")]
 position = Vector2(0, 250)
-charData = ExtResource("6_r63e7")
+char_data = ExtResource("6_r63e7")

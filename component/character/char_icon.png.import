@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://l7ibah0qc8qd"
-path="res://.godot/imported/battle_skill_button_default.png.png-40eae43ae67047781dcfd8f5dad6eb9e.ctex"
+uid="uid://dmllpht8vqtwc"
+path="res://.godot/imported/char_icon.png-71770b0c07e5f3ed1a9bdcef483d632b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ui/component/skill_button/battle_skill_button_default.png.png"
-dest_files=["res://.godot/imported/battle_skill_button_default.png.png-40eae43ae67047781dcfd8f5dad6eb9e.ctex"]
+source_file="res://component/character/char_icon.png"
+dest_files=["res://.godot/imported/char_icon.png-71770b0c07e5f3ed1a9bdcef483d632b.ctex"]
 
 [params]
 

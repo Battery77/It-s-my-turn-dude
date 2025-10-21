@@ -1,0 +1,76 @@
+[gd_scene load_steps=5 format=3 uid="uid://t767nkyp732h"]
+
+[ext_resource type="Texture2D" uid="uid://l7ibah0qc8qd" path="res://ui/battle_ui/skill_button/battle_skill_button_default.png.png" id="1_ax7lp"]
+[ext_resource type="Texture2D" uid="uid://dy8mbijiwi7i6" path="res://ui/battle_ui/skill_button/battle_skill_button_hover.png.png" id="2_11o7l"]
+[ext_resource type="Script" uid="uid://bgddovtwmudc8" path="res://ui/battle_ui/skill_button/battle_skill_button.gd" id="3_11o7l"]
+[ext_resource type="FontVariation" uid="uid://wkr1rkbjcs24" path="res://font/NeoDunggeunmoPro.tres" id="4_5jfbx"]
+
+[node name="SkillButton" type="TextureButton"]
+editor_description = "스킬 버튼"
+custom_minimum_size = Vector2(595, 155)
+offset_right = 595.0
+offset_bottom = 155.0
+pivot_offset = Vector2(297.5, 77.5)
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("1_ax7lp")
+texture_hover = ExtResource("2_11o7l")
+stretch_mode = 3
+script = ExtResource("3_11o7l")
+
+[node name="SkillName" type="Label" parent="."]
+editor_description = "이름"
+layout_mode = 0
+offset_left = 110.0
+offset_top = 10.0
+offset_right = 485.0
+offset_bottom = 145.0
+theme_override_fonts/font = ExtResource("4_5jfbx")
+theme_override_font_sizes/font_size = 64
+text = "스킬 이름"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SkillDamage" type="Label" parent="."]
+editor_description = "데미지"
+layout_mode = 0
+offset_left = 495.0
+offset_top = 10.0
+offset_right = 585.0
+offset_bottom = 145.0
+theme_override_fonts/font = ExtResource("4_5jfbx")
+theme_override_font_sizes/font_size = 32
+text = "9999%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimeContainer" type="VBoxContainer" parent="."]
+editor_description = "스킬 턴 수 컨데이너"
+layout_mode = 0
+offset_left = 25.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 145.0
+theme_override_constants/separation = 10
+
+[node name="CastTime" type="Label" parent="TimeContainer"]
+editor_description = "발동 턴 수"
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_5jfbx")
+theme_override_font_sizes/font_size = 32
+text = "99.9"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cooldown" type="Label" parent="TimeContainer"]
+editor_description = "반동 턴 수"
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_5jfbx")
+theme_override_font_sizes/font_size = 32
+text = "99.9"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

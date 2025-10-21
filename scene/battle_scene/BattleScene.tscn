@@ -1,9 +1,17 @@
-[gd_scene load_steps=3 format=3 uid="uid://b2ixww42ja3tc"]
+[gd_scene load_steps=4 format=3 uid="uid://b2ixww42ja3tc"]
 
+[ext_resource type="Texture2D" uid="uid://c768dsix41kfw" path="res://scene/battle_scene/battle_background.png" id="1_bi5e7"]
 [ext_resource type="PackedScene" uid="uid://4rdmibw41hk8" path="res://field/battle_field/battle_field.tscn" id="1_hk5yd"]
 [ext_resource type="PackedScene" uid="uid://d1d8wlt871jdr" path="res://ui/battle_ui/battle_ui.tscn" id="2_bi5e7"]
 
 [node name="BattleScene" type="Node"]
+editor_description = "배틀 화면"
+
+[node name="Background" type="TextureRect" parent="."]
+editor_description = "배경"
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("1_bi5e7")
 
 [node name="BattleField" parent="." instance=ExtResource("1_hk5yd")]
 

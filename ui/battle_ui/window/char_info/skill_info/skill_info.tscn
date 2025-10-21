@@ -1,0 +1,62 @@
+[gd_scene load_steps=4 format=3 uid="uid://co0vom12n1acy"]
+
+[ext_resource type="Script" uid="uid://dw60u7thxo5gs" path="res://ui/battle_ui/window/char_info/skill_info/skill_info.gd" id="1_j84ea"]
+[ext_resource type="FontVariation" uid="uid://wkr1rkbjcs24" path="res://font/NeoDunggeunmoPro.tres" id="1_ood4o"]
+[ext_resource type="Texture2D" uid="uid://dcfxne2tlgjtm" path="res://component/skill/skill_icon.png" id="1_tifuv"]
+
+[node name="SkillInfo" type="Control"]
+custom_minimum_size = Vector2(385, 135)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1535.0
+offset_bottom = -945.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j84ea")
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(55, 55)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = 95.0
+offset_bottom = 95.0
+texture = ExtResource("1_tifuv")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 22.0
+offset_right = 255.0
+offset_bottom = 113.0
+theme_override_constants/separation = 9
+
+[node name="Name" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_ood4o")
+theme_override_font_sizes/font_size = 16
+text = "스킬 이름"
+vertical_alignment = 1
+
+[node name="DamageRatio" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_ood4o")
+theme_override_font_sizes/font_size = 16
+text = "대미지 계수 : 9999%"
+vertical_alignment = 1
+
+[node name="CastTime" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_ood4o")
+theme_override_font_sizes/font_size = 16
+text = "시전 시간 : 99.9"
+vertical_alignment = 1
+
+[node name="Cooldown" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_ood4o")
+theme_override_font_sizes/font_size = 16
+text = "쿨타임 : 99.9"
+vertical_alignment = 1
